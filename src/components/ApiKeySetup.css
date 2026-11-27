@@ -1,0 +1,53 @@
+.api-setup {
+  text-align: center;
+  padding: 32px 16px;
+}
+.api-icon {
+  width: 64px;
+  height: 64px;
+  background: linear-gradient(135deg, #6c63ff, #48cfad);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+  font-size: 1.6rem;
+}
+.api-setup h3 { font-size: 1.1rem; margin-bottom: 10px; }
+.api-setup p { font-size: 0.85rem; color: rgba(255,255,255,0.65); line-height: 1.6; margin-bottom: 20px; }
+.api-setup a { color: #48cfad; text-decoration: none; }
+.api-setup a:hover { text-decoration: underline; }
+
+.api-input-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.api-input-row input {
+  flex: 1;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 10px;
+  padding: 10px 14px;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.85rem;
+  outline: none;
+}
+.api-input-row input:focus { border-color: #48cfad; }
+.api-input-row button {
+  background: linear-gradient(135deg, #6c63ff, #48cfad);
+  border: none;
+  color: #fff;
+  padding: 10px 22px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 0.88rem;
+  transition: opacity 0.2s;
+}
+.api-input-row button:disabled { opacity: 0.5; cursor: not-allowed; }
+.api-input-row button:hover:not(:disabled) { opacity: 0.9; }
+
+.api-hint { font-size: 0.75rem; color: rgba(255,255,255,0.35) !important; margin-bottom: 0 !important; }
